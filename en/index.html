@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TabFree – Training-Free Classification with Tabular Foundation Models</title>
+<link rel="alternate" hreflang="hr" href="https://goreski.github.io/tabfree/">
+<meta name="description" content="TabFree: a research project at the Faculty of Informatics in Pula on training-free classification with tabular foundation models.">
+<style>
+  :root { --text:#1f2328; --muted:#5b6470; --accent:#1f3a64; --bg:#ffffff; --line:#e3e6ea; }
+  @media (prefers-color-scheme: dark) { :root { --text:#e6e8eb; --muted:#a3abb5; --accent:#8fb3e8; --bg:#14171b; --line:#2a2f36; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 16px 64px; }
+  .acr { font-size:15px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); font-weight:700; margin:0 0 8px; }
+  h1 { font-size:30px; line-height:1.25; margin:0 0 6px; }
+  .en { color:var(--muted); margin:0 0 32px; }
+  h2 { font-size:19px; margin:36px 0 10px; padding-top:20px; border-top:1px solid var(--line); }
+  dl { display:grid; grid-template-columns:max-content 1fr; gap:6px 20px; margin:0; }
+  dt { color:var(--muted); }
+  dd { margin:0; }
+  ol { padding-left:22px; }
+  a { color:var(--accent); }
+  footer { margin-top:48px; color:var(--muted); font-size:14px; }
+  @media (max-width:520px) { dl { grid-template-columns:1fr; } dd { margin-bottom:8px; } }
+  .lang { text-align:right; font-size:14px; margin:0 0 24px; color:var(--muted); }
+  .lang a { text-decoration:none; }
+  .lang strong { color:var(--text); }
+</style>
+</head>
+<body>
+<main>
+  <p class="lang"><a href="../" hreflang="hr">HR</a> · <strong>EN</strong></p>
+  <p class="acr">TabFree</p>
+  <h1>Training-Free Classification with Tabular Foundation Models</h1>
+  <p class="en">Klasifikacija bez treniranja pomoću tabličnih temeljnih modela</p>
+
+  <dl>
+    <dt>Principal investigator</dt><dd>Assoc. Prof. Goran Oreški, PhD</dd>
+    <dt>Institution</dt><dd>Faculty of Informatics in Pula, Juraj Dobrila University of Pula</dd>
+    <dt>Funding</dt><dd>Faculty of Informatics in Pula, call FIPU-FNP-2026</dd>
+    <dt>Duration</dt><dd>12 months</dd>
+    <dt>Contact</dt><dd><a href="mailto:goreski@unipu.hr">goreski@unipu.hr</a></dd>
+  </dl>
+
+  <h2>About the project</h2>
+  <p>Tabular data is the most common form of data in science, industry and the public sector, and classification on such data has traditionally required training and tuning a model for every new dataset. Tabular foundation models, such as TabPFN, which is based on the Prior-Fitted Networks paradigm, are pre-trained on a large number of synthetically generated datasets and make predictions in context, without training on the target data.</p>
+  <p>The project investigates training-free classification with tabular foundation models: to what extent such models can replace models trained separately for each dataset, how to apply them to more complex classification tasks, and how to ensure that their predictions are accurate and consistent. The approaches are evaluated on standard benchmark datasets against published methods.</p>
+
+  <h2>Objectives</h2>
+  <ol>
+    <li>Investigate the capabilities and limitations of tabular foundation models (e.g. TabPFN) for classification without training on the target data.</li>
+    <li>Develop a training-free approach for more complex classification tasks that yields accurate and consistent predictions.</li>
+    <li>Compare the proposed approach with published methods that are trained separately for each dataset, on standard benchmark datasets.</li>
+    <li>Publicly release reproducible code and results.</li>
+  </ol>
+
+  <h2>Results</h2>
+  <p>Publications, code and results of the project will be published on this page and in the <a href="https://github.com/goreski/tabfree">project repository</a>.</p>
+
+  <footer>Keywords: tabular foundation models, training-free classification, in-context learning, Prior-Fitted Networks, TabPFN, tabular data</footer>
+</main>
+</body>
+</html>
