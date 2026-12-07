@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TabFree – Klasifikacija bez treniranja pomoću tabličnih temeljnih modela</title>
+<meta name="description" content="TabFree: istraživački projekt Fakulteta informatike u Puli o klasifikaciji bez treniranja pomoću tabličnih temeljnih modela.">
+<style>
+  :root { --text:#1f2328; --muted:#5b6470; --accent:#1f3a64; --bg:#ffffff; --line:#e3e6ea; }
+  @media (prefers-color-scheme: dark) { :root { --text:#e6e8eb; --muted:#a3abb5; --accent:#8fb3e8; --bg:#14171b; --line:#2a2f36; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 16px 64px; }
+  .acr { font-size:15px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); font-weight:700; margin:0 0 8px; }
+  h1 { font-size:30px; line-height:1.25; margin:0 0 6px; }
+  .en { color:var(--muted); margin:0 0 32px; }
+  h2 { font-size:19px; margin:36px 0 10px; padding-top:20px; border-top:1px solid var(--line); }
+  dl { display:grid; grid-template-columns:max-content 1fr; gap:6px 20px; margin:0; }
+  dt { color:var(--muted); }
+  dd { margin:0; }
+  ol { padding-left:22px; }
+  a { color:var(--accent); }
+  footer { margin-top:48px; color:var(--muted); font-size:14px; }
+  @media (max-width:520px) { dl { grid-template-columns:1fr; } dd { margin-bottom:8px; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="acr">TabFree</p>
+  <h1>Klasifikacija bez treniranja pomoću tabličnih temeljnih modela</h1>
+  <p class="en">Training-Free Classification with Tabular Foundation Models</p>
+
+  <dl>
+    <dt>Voditelj</dt><dd>izv. prof. dr. sc. Goran Oreški</dd>
+    <dt>Ustanova</dt><dd>Fakultet informatike u Puli, Sveučilište Jurja Dobrile u Puli</dd>
+    <dt>Financiranje</dt><dd>Fakultet informatike u Puli, poziv FIPU-FNP-2026</dd>
+    <dt>Trajanje</dt><dd>12 mjeseci</dd>
+    <dt>Kontakt</dt><dd><a href="mailto:goreski@unipu.hr">goreski@unipu.hr</a></dd>
+  </dl>
+
+  <h2>O projektu</h2>
+  <p>Tablični podaci najčešći su oblik podataka u znanosti, gospodarstvu i javnom sektoru, a klasifikacija nad njima tradicionalno zahtijeva treniranje i podešavanje modela za svaki novi skup podataka. Tablični temeljni modeli (tabular foundation models), poput TabPFN-a utemeljenog na paradigmi Prior-Fitted Networks, prethodno su naučeni na velikom broju sintetički generiranih skupova podataka i predviđaju in-context, bez treniranja na ciljnim podacima.</p>
+  <p>Projekt istražuje klasifikaciju bez treniranja pomoću tabličnih temeljnih modela: u kojoj mjeri takvi modeli mogu zamijeniti modele koji se treniraju posebno za svaki skup podataka, kako ih primijeniti na složenije klasifikacijske zadatke te kako osigurati da njihove predikcije budu točne i konzistentne. Pristupi se vrednuju na standardnim benchmark skupovima podataka u usporedbi s objavljenim metodama.</p>
+
+  <h2>Ciljevi</h2>
+  <ol>
+    <li>Istražiti mogućnosti i ograničenja tabličnih temeljnih modela (npr. TabPFN) za klasifikaciju bez treniranja na ciljnim podacima.</li>
+    <li>Razviti pristup klasifikaciji bez treniranja za složenije klasifikacijske zadatke, uz točne i konzistentne predikcije.</li>
+    <li>Usporediti predloženi pristup s objavljenim metodama koje se treniraju posebno za svaki skup podataka na standardnim benchmark skupovima podataka.</li>
+    <li>Javno objaviti reproducibilan kod i rezultate.</li>
+  </ol>
+
+  <h2>Rezultati</h2>
+  <p>Publikacije, kod i rezultati projekta bit će objavljeni na ovoj stranici i u <a href="https://github.com/goreski/tabfree">repozitoriju projekta</a>.</p>
+
+  <footer>Ključne riječi: tablični temeljni modeli, klasifikacija bez treniranja, učenje u kontekstu, Prior-Fitted Networks, TabPFN, tablični podaci</footer>
+</main>
+</body>
+</html>
